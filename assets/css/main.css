@@ -1,0 +1,252 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Concert+One&family=Itim&display=swap'); */
+
+html {
+    background: rgb(var(--v-theme-background));
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+  font-family: 'lazyDog';
+  src: url('../fonts/Lazydog.otf') format('OpenType');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FCrainbow';
+  src: url('../fonts/FC Rainbow Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Index.UncleWaffle {
+  white-space: pre-line;
+  font-weight: bolder;
+  line-height: 1;
+}
+
+.HeroText {
+  white-space: pre-line;
+}
+
+.font-fc {
+  font-family: 'FCrainbow', sans-serif !important;
+}
+
+.font-lazy {
+  font-family: 'lazyDog', sans-serif !important;
+}
+
+.TopicMenu {
+    font-weight: bold;
+    white-space: pre-line;
+  }
+
+@media screen and (max-width: 1920px) {
+  .UncleWaffle {
+    font-size: 190px;
+  }
+  .HeroText {
+    font-size: 50px;
+    margin-top: 60px;
+  }
+  .logoImg {
+    width: 2000px;
+  }
+  .Topic {
+    font-size: 90px;
+    font-weight: bold;
+    white-space: pre-line;
+  }
+  .TopicContact {
+    font-size: 70px;
+    white-space: pre-line;
+  }
+  .contentText {
+    font-size: 35px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .content_contactText {
+    font-size: 25px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .aboutImg {
+    width: 200px;
+  }
+  .WaffleImg {
+    width: 700px;
+  }
+  .TopicMenu {
+    margin-top: 30px;
+    font-size: 45px;
+  }
+  .map{
+    width: 1000px;
+    height: 600px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .UncleWaffle {
+    font-size: 150px;
+  }
+  .HeroText {
+    font-size: 40px;
+    margin-top: 60px;
+  }
+  .logoImg {
+    width: 1800px;
+  }
+  .Topic {
+    font-size: 75px;
+    white-space: pre-line;
+  }
+  .TopicContact {
+    font-size: 50px;
+    white-space: pre-line;
+  }
+  .contentText {
+    font-size: 30px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .content_contactText {
+    font-size: 25px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .aboutImg {
+    width: 200px;
+  }
+  .WaffleImg {
+    width: 500px;
+  }
+  .TopicMenu {
+    margin-top: 30px;
+    font-size: 40px;
+  }
+  .map{
+    width: 1000px;
+    height: 600px;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .UncleWaffle {
+    font-size: 140px;
+  }
+  .HeroText {
+    font-size: 40px;
+    margin-top: 60px;
+  }
+  .logoImg {
+    width: 1700px;
+  }
+  .Topic {
+    font-size: 60px;
+    white-space: pre-line;
+  }
+  .TopicContact {
+    font-size: 50px;
+    white-space: pre-line;
+  }
+  .contentText {
+    font-size: 22px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .content_contactText {
+    font-size: 25px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .aboutImg {
+    width: 200px;
+  }
+  .WaffleImg {
+    width: 500px;
+  }
+  .TopicMenu {
+    margin-top: 30px;
+    font-size: 30px;
+  }
+  .map{
+    width: 1000px;
+    height: 600px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .UncleWaffle {
+    font-size: 90px;
+  }
+  .HeroText {
+    font-size: 20px;
+    margin-top: 60px;
+  }
+  .logoImg {
+    width: 500px;
+  }
+  .Topic {
+    font-size: 40px;
+    white-space: pre-line;
+  }
+  .TopicContact {
+    font-size: 50px;
+    white-space: pre-line;
+  }
+  .contentText {
+    font-size: 17px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .content_contactText {
+    font-size: 25px;
+    white-space: pre-line;
+    margin-top: 10px;
+  }
+  .aboutImg {
+    width: 200px;
+  }
+  .TopicMenu {
+    margin-top: 30px;
+  }
+  .map{
+    width: 300px;
+    height: 400px;
+  }
+}
+
+/* .concert-one-regular {
+  font-family: "Concert One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.itim-regular {
+  font-family: "Itim", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+

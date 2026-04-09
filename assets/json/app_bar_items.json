@@ -1,0 +1,14 @@
+[
+    {
+        "title": "app_bar.home",
+        "route": "/"
+    },
+    {
+        "title": "app_bar.about",
+        "route": "/about"
+    },
+    {
+        "title": "app_bar.contact",
+        "route": "/contact"
+    }
+]

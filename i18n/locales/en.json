@@ -1,0 +1,47 @@
+{
+    "UncleWaffle": "UNCLE\nWAFFLE",
+    "HeroText": "Test the joy,\nTest my WAFFLE",
+    "change_language": "Change language",
+    "click_me": "Click Me!",
+    "why_choose_us": "WHY CHOOSE US?",
+    "content_why_choose": "Our waffles are made care,\nseaved with a smile.",
+
+    "topic_menu": "POPULAR WAFFLE",
+    "WF_milk": "No filling",
+    "WF_milk_text": "Let the Taste the waffle shine\nno distractions, just pure golden goodness.",
+    "WF_raisin": "Raisin",
+    "WF_raisin_text": "Juicy raisin tucked inside our fluffy waffle bring a chewy suppise in every bite.",
+    "WF_corn": "Corn",
+    "WF_corn_text": "The natural sweetness of corn blends perfectly with the soft waffle.\na classic favorite for those who love a gentle flavor",
+    "WF_chocolate": "Chocolate",
+    "WF_chocolate_text": "Melted chocolate inside a crispy shell rich, gooey, and totally irresistible.",
+    
+    "FlourText": "Premium ingredients",
+    "WaffleText": "Crisp on the outside,\nfluffy in side",
+    "packageText": "Perfect for gifting",
+
+    "FAQ": "F.A.Q",
+    "Q1": "Can I pre-order waffles?",
+    "Ans1": "Yes, you can! Just place your order at least 1 day in advance via our Facebook page so we can prepare everything fresh for you.",
+    "Q2": "Do you offer delivery service?",
+    "Ans2": "Yes, we do! We deliver through Grab or LineMan, and also offer pick-up at designated locations (depending on service areas).",
+    "Q3": "How long does it take to make a waffle?",
+    "Ans3": "If there’s no waiting queue, it usually takes about 5–10 minutes per waffle, depending on your chosen filling or toppings.",
+    "Q4": "What kinds of waffles do you have?",
+    "Ans4": "We use one signature waffle batter — soft and fragrant, homemade-style. You can choose from various fillings like chocolate, raisins, or corn, or go with no filling at all. Up to you!",
+
+    "Contact": "Contact us",
+    "email": "email us",
+    "call": "call us",
+    "follow": "follow",
+
+    "app_bar": {
+        "home": "Home",
+        "about": "About",
+        "contact": "Contact"
+    },
+    "theme": {
+        "light": "Light",
+        "dark": "Dark"
+    }
+}
